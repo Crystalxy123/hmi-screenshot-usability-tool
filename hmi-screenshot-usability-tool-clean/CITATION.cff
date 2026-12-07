@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "HMI screenshot usability tool: a single-file, offline browser tool for screenshot-based usability testing of process-control displays"
+version: 1.0.0
+repository-code: "https://github.com/Crystalxy123/hmi-screenshot-usability-tool"
+url: "https://crystalxy123.github.io/hmi-screenshot-usability-tool/"
+date-released: 2026-12-07
+license: MIT
+authors:
+  - family-names: Qing
+    given-names: Tao
+    affiliation: Hunan Institute of Technology
+  - family-names: Xiao
+    given-names: Xingyu
+    affiliation: Institute of Nuclear and New Energy Technology, Tsinghua University
+  - family-names: Xu
+    given-names: Youlong
+    affiliation: Nuclear and Radiation Safety Center, Ministry of Ecology and Environment
+keywords: [human-system interface, usability testing, nuclear power plant, DCS display, NASA-TLX, System Usability Scale]
+references:
+  - type: dataset
+    title: "Screenshot-based usability test of redesigned nuclear power plant DCS displays: exemplar dataset"
+    doi: 10.5281/zenodo.24913414

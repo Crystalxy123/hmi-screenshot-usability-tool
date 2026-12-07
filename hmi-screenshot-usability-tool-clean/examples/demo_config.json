@@ -1,0 +1,248 @@
+{
+ "version": 1,
+ "settings": {
+  "timeout_s": 60,
+  "hit_tolerance_px": 8,
+  "shuffle_within_block": true,
+  "rest_s": 30,
+  "feedback_ms": 300,
+  "admin_pass": "1234"
+ },
+ "consent_text": "欢迎参加本次界面可用性实验。\n\n这是一个演示。你将看到两组虚构的监控画面，每组 3 道题，请根据题目提示，在截图上尽快且准确地点击目标。每组结束后填写两份简短问卷。\n\n本实验只记录点击位置与用时，不记录姓名、学号等个人身份信息，数据仅用于科研分析。你可以随时向主试提出停止实验。",
+ "assignment": [
+  {
+   "participant_id": "P01",
+   "blocks": [
+    {
+     "version": "old",
+     "set": "A"
+    },
+    {
+     "version": "new",
+     "set": "B"
+    }
+   ]
+  },
+  {
+   "participant_id": "P02",
+   "blocks": [
+    {
+     "version": "new",
+     "set": "A"
+    },
+    {
+     "version": "old",
+     "set": "B"
+    }
+   ]
+  },
+  {
+   "participant_id": "P03",
+   "blocks": [
+    {
+     "version": "old",
+     "set": "B"
+    },
+    {
+     "version": "new",
+     "set": "A"
+    }
+   ]
+  },
+  {
+   "participant_id": "P04",
+   "blocks": [
+    {
+     "version": "new",
+     "set": "B"
+    },
+    {
+     "version": "old",
+     "set": "A"
+    }
+   ]
+  }
+ ],
+ "screens": [
+  {
+   "screen_id": "D01",
+   "category": "演示目录",
+   "name": "演示画面目录",
+   "images": {
+    "old": "D01_old",
+    "new": "D01_new"
+   },
+   "tasks": {
+    "A": {
+     "type": "navigation",
+     "prompt": "打开画面 DEMO-07",
+     "hotspots": {
+      "old": [
+       {
+        "x": 0.025,
+        "y": 0.2611,
+        "w": 0.1578,
+        "h": 0.0933
+       }
+      ],
+      "new": [
+       {
+        "x": 0.025,
+        "y": 0.2889,
+        "w": 0.151,
+        "h": 0.1067
+       }
+      ]
+     }
+    },
+    "B": {
+     "type": "navigation",
+     "prompt": "打开画面 DEMO-18",
+     "hotspots": {
+      "old": [
+       {
+        "x": 0.8172,
+        "y": 0.3556,
+        "w": 0.1578,
+        "h": 0.0933
+       }
+      ],
+      "new": [
+       {
+        "x": 0.824,
+        "y": 0.4111,
+        "w": 0.151,
+        "h": 0.1067
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "screen_id": "D02",
+   "category": "演示流程图",
+   "name": "演示流程图：储罐系统",
+   "images": {
+    "old": "D02_old",
+    "new": "D02_new"
+   },
+   "tasks": {
+    "A": {
+     "type": "reading",
+     "prompt": "点击储罐 T-2 的液位读数",
+     "hotspots": {
+      "old": [
+       {
+        "x": 0.4094,
+        "y": 0.5778,
+        "w": 0.1,
+        "h": 0.0511
+       }
+      ],
+      "new": [
+       {
+        "x": 0.4094,
+        "y": 0.5778,
+        "w": 0.1,
+        "h": 0.0511
+       }
+      ]
+     }
+    },
+    "B": {
+     "type": "device",
+     "prompt": "点击泵 P-3",
+     "hotspots": {
+      "old": [
+       {
+        "x": 0.7156,
+        "y": 0.7222,
+        "w": 0.05,
+        "h": 0.1244
+       }
+      ],
+      "new": [
+       {
+        "x": 0.7156,
+        "y": 0.7222,
+        "w": 0.05,
+        "h": 0.1244
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "screen_id": "D03",
+   "category": "演示流程图",
+   "name": "演示流程图：换热回路",
+   "images": {
+    "old": "D03_old",
+    "new": "D03_new"
+   },
+   "tasks": {
+    "A": {
+     "type": "reading",
+     "prompt": "点击热侧出口温度读数",
+     "hotspots": {
+      "old": [
+       {
+        "x": 0.7,
+        "y": 0.2778,
+        "w": 0.1125,
+        "h": 0.0511
+       }
+      ],
+      "new": [
+       {
+        "x": 0.7,
+        "y": 0.2778,
+        "w": 0.1125,
+        "h": 0.0511
+       }
+      ]
+     }
+    },
+    "B": {
+     "type": "device",
+     "prompt": "点击阀门 V-21",
+     "hotspots": {
+      "old": [
+       {
+        "x": 0.76,
+        "y": 0.6556,
+        "w": 0.0425,
+        "h": 0.1
+       }
+      ],
+      "new": [
+       {
+        "x": 0.76,
+        "y": 0.6556,
+        "w": 0.0425,
+        "h": 0.1
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "practice": [
+  {
+   "image": "practice_1",
+   "prompt": "点击水箱 T-2 的液位读数",
+   "hotspots": [
+    {
+     "x": 0.4437,
+     "y": 0.5778,
+     "w": 0.0875,
+     "h": 0.0444
+    }
+   ]
+  }
+ ],
+ "preference_screen": "D02"
+}
